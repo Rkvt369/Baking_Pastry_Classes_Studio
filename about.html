@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Story | Baking Studio Heritage</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+    <link rel="apple-touch-icon" href="assets/images/favicon.svg">
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/style.css?v=3.0">
+    <link rel="stylesheet" href="assets/css/dark-mode.css?v=2.0">
+    <link rel="stylesheet" href="assets/css/rtl.css?v=2.2">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <div class="logo-icon"><i class="fas fa-birthday-cake"></i></div>
+                <span>Baking Studio</span>
+            </a>
+
+            <nav class="nav-menu">
+                <a href="index.html" class="nav-link">Home 1</a>
+                <a href="home-2.html" class="nav-link">Home 2</a>
+                <a href="about.html" class="nav-link active">About</a>
+                <a href="courses.html" class="nav-link">Courses</a>
+                <a href="workshops.html" class="nav-link">Workshops</a>
+                <a href="gallery.html" class="nav-link">Gallery</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+                <div class="mobile-menu-actions">
+                    <div class="menu-toggle-row">
+                        <button class="rtl-toggle">RTL</button>
+                        <button class="theme-toggle"><i class="fas fa-moon"></i></button>
+                    </div>
+                    <a href="login.html" class="login-btn">Login</a>
+                </div>
+            </nav>
+
+            <div class="nav-actions">
+                <button class="rtl-toggle">RTL</button>
+                <button class="theme-toggle"><i class="fas fa-moon"></i></button>
+                <a href="login.html" class="login-btn">Login</a>
+                <button class="mobile-toggle"><i class="fas fa-bars"></i></button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Banner -->
+    <section class="hero hero-subpage">
+        <img src="assets/images/img14.png" alt="About Hero" class="hero-bg">
+        <div class="container">
+            <div class="hero-content fade-in">
+                <span class="hero-tagline">Legacy & Innovation</span>
+                <h1 class="hero-title section-title-split">Our Heritage of Precision</h1>
+                <p class="hero-subtitle">Discover the story behind our world-class baking academy and our
+                    unwavering commitment to artisan perfection.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Academy Story -->
+    <section class="academy-story">
+        <div class="container">
+            <div class="split-grid about-history-grid">
+                <div class="split-col-content">
+                    <div class="history-header" data-reveal>
+                        <span class="hero-tagline" style="color: var(--primary-gold);">The Beginning</span>
+                        <h2 class="section-title-split about-story-title" style="margin-bottom: 1rem;">Born in Geneva, Refined by Tradition</h2>
+                    </div>
+                        <p style="margin-bottom: 1.5rem; color: var(--text-muted);">The Pastry Academy was founded in
+                            1998
+                            by Chef Pierre, a master baker with a vision to preserve the endangered skills
+                            of
+                            artisan baking. What started as a small workshop in the heart of Geneva has grown
+                            into a
+                            world-renowned institution.</p>
+                        <p style="color: var(--text-muted);">Today, we stand as a bridge between the historical
+                            techniques
+                            of the 18th century and the cutting-edge culinary innovations of the modern era. Our graduates
+                            are
+                            the keepers of tradition, ensuring that the world's most exquisite artisan pastries continue to
+                            delight
+                            with perfection.</p>
+                    </div>
+                </div>
+                <div data-reveal class="split-col-img">
+                    <img src="assets/images/hero-about.png" alt="History"
+                        style="border-radius: 30px; box-shadow: var(--card-shadow);">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Meet the Instructors (Reuse/Refine) -->
+    <section class="instructors-preview" style="background: var(--primary-black); color: white;">
+        <div class="container">
+            <div style="text-align: center; margin-bottom: 5rem;">
+                <span class="hero-tagline" style="color: var(--primary-gold);">Our Mentors</span>
+                <h2 class="section-title-split" style="color: white;">Master Bakers</h2>
+            </div>
+
+            <div class="instructors-grid">
+                <div data-reveal class="instructor-card">
+                    <img src="assets/images/img32.png" alt="Jean-Pierre Roche" class="instructor-img">
+                    <h3 class="instructor-name">Jean-Pierre Roche</h3>
+                    <p class="instructor-role">Head Master Baker</p>
+                </div>
+                <div data-reveal class="instructor-card">
+                    <img src="assets/images/alumni_elena_kovacs.png"
+                        alt="Isabella Moretti" class="instructor-img">
+                    <h3 class="instructor-name">Isabella Moretti</h3>
+                    <p class="instructor-role">Pastry Chef</p>
+                </div>
+                <div data-reveal class="instructor-card">
+                    <img src="assets/images/alumni_jameson_miller.png" alt="Hans Zimmer"
+                        class="instructor-img">
+                    <h3 class="instructor-name">Hans Zimmer</h3>
+                    <p class="instructor-role">Chocolatier</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <style>
+        .philosophy-bento { padding: 8rem 0; background: var(--bg-body); }
+        .bento-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            grid-template-rows: 280px 280px;
+            gap: 1.5rem;
+        }
+        .bento-item {
+            position: relative;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: var(--card-shadow);
+            background: white; 
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end;
+            transition: transform 0.3s ease;
+        }
+        .bento-item img {
+            position: absolute;
+            top: 0; left: 0;
+            width: 100%; height: 100%;
+            object-fit: cover;
+            z-index: 1;
+            transition: transform 0.6s ease;
+        }
+        .bento-item:hover img {
+            transform: scale(1.08);
+        }
+        .bento-overlay {
+            position: relative;
+            z-index: 2;
+            background: linear-gradient(to top, rgba(0,0,0,0.9) 0%, rgba(0,0,0,0.4) 60%, rgba(0,0,0,0) 100%);
+            padding: 2.5rem 2rem;
+            color: white;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end;
+        }
+        .bento-overlay h3 { color: var(--primary-gold); margin-bottom: 0.5rem; font-size: 1.8rem; }
+        .bento-overlay p { color: rgba(255,255,255,0.9); font-size: 1rem; margin: 0; line-height: 1.6; }
+        
+        .bento-content-only {
+            padding: 2rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            height: 100%;
+            background: var(--primary-black);
+            color: white;
+            text-align: center;
+            position: relative;
+            z-index: 2;
+        }
+        .bento-content-only h3 { color: var(--primary-gold); margin-bottom: 0.5rem; font-size: 1.5rem; }
+
+        .bento-large { grid-column: span 2; grid-row: span 2; }
+        .bento-wide { grid-column: span 2; grid-row: span 1; }
+        .bento-small { grid-column: span 1; grid-row: span 1; }
+
+        @media (max-width: 991px) {
+            .bento-grid {
+                grid-template-columns: 1fr;
+                grid-template-rows: auto;
+            }
+            .bento-item { grid-column: span 1 !important; grid-row: auto !important; min-height: 350px; }
+        }
+    </style>
+
+    <!-- Baking Philosophy Bento Box -->
+    <section class="philosophy-bento">
+        <div class="container">
+            <div style="text-align: center; margin-bottom: 5rem;" data-reveal>
+                <span class="hero-tagline" style="color: var(--primary-gold);">Strategic Foundations</span>
+                <h2 class="section-title-split" style="margin-bottom: 1.5rem;">The Pillars of Excellence</h2>
+                <p style="color: var(--text-muted); max-width: 800px; margin: 0 auto; line-height: 1.8;">
+                    Baking Studio is built upon a foundation of uncompromising quality, artistic expression, and exact scientific precision. We believe true mastery requires dedication to all these pillars.
+                </p>
+            </div>
+
+            <div class="bento-grid">
+                <!-- Large Box -->
+                <div class="bento-item bento-large" data-reveal>
+                    <img src="assets/images/img20.png" alt="Artisan Heritage">
+                    <div class="bento-overlay">
+                        <h3>Artisan Heritage</h3>
+                        <p>Preserving centuries-old traditional European baking methods while passing them down to the next generation of master pastry chefs.</p>
+                    </div>
+                </div>
+                
+                <!-- Wide Box -->
+                <div class="bento-item bento-wide" data-reveal>
+                    <img src="assets/images/img30.png" alt="Scientific Precision">
+                    <div class="bento-overlay">
+                        <h3 style="font-size: 1.5rem;">Scientific Precision</h3>
+                        <p style="font-size: 0.95rem;">Mastering the exact chemistry of temperature, hydration, and fermentation to achieve perfect, reproducible results every single time.</p>
+                    </div>
+                </div>
+
+                <!-- Small Content Box -->
+                <div class="bento-item bento-small" data-reveal>
+                    <div class="bento-content-only">
+                        <i class="fas fa-leaf" style="font-size: 2.5rem; color: var(--primary-gold); margin-bottom: 1rem;"></i>
+                        <h3 style="font-size: 1.3rem;">Pure Ingredients</h3>
+                        <p style="font-size: 0.9rem; color: #aaa;">Sourcing only the finest local, organic, and sustainable ingredients.</p>
+                    </div>
+                </div>
+
+                <!-- Small Image Box -->
+                <div class="bento-item bento-small" data-reveal>
+                    <img src="assets/images/img31.png" alt="Creative Innovation">
+                    <div class="bento-overlay" style="padding: 1.5rem;">
+                        <h3 style="font-size: 1.3rem;">Innovation</h3>
+                        <p style="font-size: 0.9rem;">Pushing modern flavor profiles & artistry.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <div class="logo footer-logo">
+                        <div class="logo-icon"><i class="fas fa-birthday-cake"></i></div>
+                        <span>Baking Studio</span>
+                    </div>
+                    <p class="footer-desc">Preserving the timeless art of artisan baking through world-class
+                        education and elite craftsmanship training.</p>
+                    <div class="footer-socials">
+                        <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+
+                <div>
+                    <h4 class="footer-title">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="courses.html">Courses</a></li>
+
+                        <li><a href="about.html">Our Story</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="footer-title">Courses</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Artisan Baking</a></li>
+                        <li><a href="#">Advanced Pastry</a></li>
+                        <li><a href="#">Professional Baking</a></li>
+                        <li><a href="#">Cake Decorating</a></li>
+                        <li><a href="#">Certifications</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="footer-title">Contact</h4>
+                    <ul class="footer-links">
+                        <li style="display: flex; gap: 10px; align-items: flex-start;"><i class="fas fa-map-marker-alt"
+                                style="color: var(--primary-gold); margin-top: 5px;"></i> 122 Rue du Rhone, Geneva,
+                            <br>Switzerland
+                        </li>
+                        <li style="display: flex; gap: 10px; align-items: center;"><i class="fas fa-phone"
+                                style="color: var(--primary-gold);"></i> +41 22 555 0123</li>
+                        <li style="display: flex; gap: 10px; align-items: center;"><i class="fas fa-envelope"
+                                style="color: var(--primary-gold);"></i> info@bakingstudio.com</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Baking Studio. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>

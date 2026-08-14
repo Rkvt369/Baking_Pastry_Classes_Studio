@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mastery & Tradition | Baking Studio Home 2</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+    <link rel="apple-touch-icon" href="assets/images/favicon.svg">
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/dark-mode.css">
+    <link rel="stylesheet" href="assets/css/rtl.css?v=2.2">
+    <style>
+        /* Home 2 Specific Styles */
+        .hero-2 {
+            height: 100vh;
+            background: url('assets/images/hero-home-2.png') no-repeat center center/cover;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+            position: relative;
+            padding-top: 80px;
+        }
+
+        .hero-2::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: radial-gradient(circle, rgba(0, 0, 0, 0.2) 0%, rgba(0, 0, 0, 0.8) 100%);
+        }
+
+        .instructor-card:hover img {
+            transform: scale(1.1);
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <div class="logo-icon"><i class="fas fa-birthday-cake"></i></div>
+                <span>Baking Studio</span>
+            </a>
+
+            <nav class="nav-menu">
+                <a href="index.html" class="nav-link">Home 1</a>
+                <a href="home-2.html" class="nav-link active">Home 2</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="courses.html" class="nav-link">Courses</a>
+                <a href="workshops.html" class="nav-link">Workshops</a>
+                <a href="gallery.html" class="nav-link">Gallery</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+                <div class="mobile-menu-actions">
+                    <div class="menu-toggle-row">
+                        <button class="rtl-toggle">RTL</button>
+                        <button class="theme-toggle"><i class="fas fa-moon"></i></button>
+                    </div>
+                    <a href="login.html" class="login-btn">Login</a>
+                </div>
+            </nav>
+
+            <div class="nav-actions">
+                <button class="rtl-toggle">RTL</button>
+                <button class="theme-toggle"><i class="fas fa-moon"></i></button>
+                <a href="login.html" class="login-btn">Login</a>
+                <button class="mobile-toggle"><i class="fas fa-bars"></i></button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Advanced Hero Animations -->
+    <style>
+        @keyframes heroFloat {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-15px); }
+        }
+        @keyframes heroFadeUp {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .hero-split-advanced .hero-tagline { animation: heroFadeUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards; opacity: 0; }
+        .hero-split-advanced .hero-title { animation: heroFadeUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.15s forwards; opacity: 0; }
+        .hero-split-advanced .hero-desc { animation: heroFadeUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.3s forwards; opacity: 0; }
+        .hero-split-advanced .hero-btns { animation: heroFadeUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.45s forwards; opacity: 0; }
+        .hero-split-advanced .hero-image-wrapper img {
+            animation: heroFadeUp 1s cubic-bezier(0.16, 1, 0.3, 1) 0.3s forwards, heroFloat 6s ease-in-out 1.3s infinite;
+            opacity: 0;
+            transition: transform 0.5s ease;
+        }
+        .hero-split-advanced .hero-image-wrapper img:hover {
+            transform: scale(1.03) translateY(-10px);
+        }
+        @keyframes twinkleIcon {
+            0%, 100% { opacity: 0.2; transform: scale(0.8); }
+            50% { opacity: 0.8; transform: scale(1.1); }
+        }
+        .floating-icon {
+            position: absolute;
+            color: var(--primary-gold);
+            z-index: 0;
+            opacity: 0.5;
+        }
+        .icon-1 { top: 20%; left: 5%; font-size: 2rem; animation: twinkleIcon 3s infinite ease-in-out; }
+        .icon-2 { top: 70%; left: 45%; font-size: 3rem; animation: twinkleIcon 4s infinite ease-in-out 1s; }
+        .icon-3 { top: 15%; right: 40%; font-size: 1.5rem; animation: twinkleIcon 2.5s infinite ease-in-out 0.5s; }
+        .icon-4 { bottom: 10%; left: 15%; font-size: 2.5rem; animation: twinkleIcon 3.5s infinite ease-in-out 2s; }
+        @media (max-width: 991px) {
+            .mobile-center-hero { text-align: center !important; }
+            .mobile-center-hero .hero-btns { justify-content: center !important; }
+        }
+        @media (min-width: 992px) {
+            .mobile-center-hero { text-align: left !important; }
+            .mobile-center-hero .hero-btns { justify-content: flex-start !important; }
+        }
+    </style>
+
+    <!-- Cinematic Hero -->
+    <section class="hero-split hero-split-advanced" style="background: var(--bg-body); padding: 120px 0 40px; overflow: hidden; min-height: calc(100vh - 100px); display: flex; align-items: center; position: relative;">
+        <!-- Blinking Decorative Icons -->
+        <i class="fas fa-cookie floating-icon icon-1"></i>
+        <i class="fas fa-bread-slice floating-icon icon-2"></i>
+        <i class="fas fa-star floating-icon icon-3"></i>
+        <i class="fas fa-birthday-cake floating-icon icon-4"></i>
+
+        <div class="container" style="width: 100%; position: relative; z-index: 1;">
+            <div class="split-grid" style="align-items: center; gap: 4rem;">
+                <div class="split-col-content mobile-center-hero" style="order: 0;">
+                    <span class="hero-tagline">Artisan Baking</span>
+                    <h1 class="hero-title" style="font-size: clamp(3rem, 5vw, 4rem); margin-bottom: 1.2rem; line-height: 1.1; color: var(--text-heading);">Master the Art <br>of Pastry</h1>
+                    <p class="hero-desc" style="font-size: 1.1rem; margin-bottom: 2rem; color: var(--text-main);">Discover the joy of baking. Join our warm and welcoming studio to create delicious masterpieces from scratch.</p>
+                    <div class="hero-btns" style="display: flex; gap: 1rem;">
+                        <a href="courses.html" class="btn btn-primary">Discover Mastery</a>
+                        <a href="gallery.html" class="btn btn-outline">View Collection</a>
+                    </div>
+                </div>
+                <div class="split-col-img hero-image-wrapper" style="order: 1;">
+                    <img src="assets/images/img19.png" alt="Hero Mastery" style="border-radius: 20px; box-shadow: var(--card-shadow); width: 100%; height: 500px; object-fit: cover;">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <style>
+        /* Portfolio header: flex row on desktop, stacked centered on mobile/tablet */
+        .gallery-header-home2 {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 2rem;
+            margin-bottom: 3rem;
+            flex-wrap: wrap;
+        }
+        @media (max-width: 991px) {
+            .gallery-header-home2 {
+                flex-direction: column !important;
+                align-items: center !important;
+                text-align: center !important;
+            }
+            .gallery-header-home2 > div {
+                text-align: center !important;
+            }
+            .gallery-header-home2 p {
+                text-align: center !important;
+                margin: 1rem auto 0 !important;
+            }
+            .gallery-header-home2 .btn {
+                display: inline-block;
+                margin: 0 auto;
+            }
+            /* CTA section centering */
+            .cta-content {
+                text-align: center !important;
+            }
+            .cta-btns {
+                justify-content: center !important;
+                flex-wrap: wrap !important;
+            }
+        }
+    </style>
+
+    <!-- Master Instructors -->
+    <section class="instructors-section">
+        <div class="container">
+            <div style="text-align: center; margin-bottom: 5rem;">
+                <span class="hero-tagline">The Masters</span>
+                <h2 class="section-title-split">Learn from the World's Best</h2>
+            </div>
+
+            <div class="instructor-grid-home2">
+                <!-- Instructor 1 -->
+                <div class="instructor-card-home2" data-reveal>
+                    <div class="instructor-img-wrapper-home2">
+                        <img src="assets/images/hero-home-1.png"
+                            alt="Jean-Pierre Roche">
+                    </div>
+                    <h3 class="instructor-name-home2">Jean-Pierre Roche</h3>
+                    <p class="instructor-role-home2">Master Baker</p>
+                    <p class="instructor-desc-home2">40 years of experience creating award-winning artisan breads.
+                    </p>
+                </div>
+
+                <!-- Instructor 2 -->
+                <div class="instructor-card-home2" data-reveal>
+                    <div class="instructor-img-wrapper-home2">
+                        <img src="assets/images/workshop-preview.png"
+                            alt="Isabella Moretti">
+                    </div>
+                    <h3 class="instructor-name-home2">Isabella Moretti</h3>
+                    <p class="instructor-role-home2">Pastry Chef</p>
+                    <p class="instructor-desc-home2">Expert in delicate viennoiserie, croissants, and French pastries.
+                    </p>
+                </div>
+
+                <!-- Instructor 3 -->
+                <div class="instructor-card-home2" data-reveal>
+                    <div class="instructor-img-wrapper-home2">
+                        <img src="assets/images/hero-courses.png"
+                            alt="Hans Zimmer">
+                    </div>
+                    <h3 class="instructor-name-home2">Hans Zimmer</h3>
+                    <p class="instructor-role-home2">Chocolatier</p>
+                    <p class="instructor-desc-home2">Internationally renowned for his exquisite chocolate creations.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Curriculum Highlights -->
+    <style>
+        .curriculum-grid {
+            display: grid; 
+            grid-template-columns: 1fr 1fr; 
+            min-height: 600px;
+        }
+        .curriculum-text-col {
+            padding: 6rem 5rem 6rem 5rem; 
+            display: flex; 
+            flex-direction: column; 
+            justify-content: center;
+        }
+        @media (max-width: 768px) {
+            .curriculum-grid {
+                grid-template-columns: 1fr;
+            }
+            .curriculum-text-col {
+                padding: 3rem 1.5rem;
+            }
+        }
+    </style>
+    <section class="curriculum-highlights" style="background: var(--primary-black); color: white; padding: 0; overflow: hidden;">
+        <div class="curriculum-grid">
+            <!-- Left: Text Content -->
+            <div class="curriculum-text-col">
+                <div data-reveal>
+                    <span class="hero-tagline" style="color: var(--primary-gold);">Courses by Level</span>
+                    <h2 class="section-title-split" style="color: white; margin-bottom: 1.5rem;">Baking Journey Tailored For You</h2>
+                    <p style="color: rgba(255,255,255,0.7); margin-bottom: 2.5rem; font-size: 1.05rem; line-height: 1.8;">Our curriculum is designed to take
+                        you from the basics of artisan baking to the heights of high-end pastry creations.</p>
+
+                    <div class="curriculum-list-home2">
+                        <div class="curriculum-item-home2">
+                            <div class="curriculum-icon-home2"><i class="fas fa-bread-slice"></i></div>
+                            <div class="curriculum-info-home2">
+                                <h4>Beginner</h4>
+                                <p>Learn fundamental techniques, dough hydration, and essential baking skills.</p>
+                            </div>
+                        </div>
+                        <div class="curriculum-item-home2" style="margin-top: 1rem;">
+                            <div class="curriculum-icon-home2"><i class="fas fa-cookie-bite"></i></div>
+                            <div class="curriculum-info-home2">
+                                <h4>Advanced</h4>
+                                <p>Master intricate pastries, complex flavor profiles, and professional plating.</p>
+                            </div>
+                        </div>
+                        <div class="curriculum-item-home2" style="margin-top: 1rem;">
+                            <div class="curriculum-icon-home2"><i class="fas fa-crown"></i></div>
+                            <div class="curriculum-info-home2">
+                                <h4>Professional</h4>
+                                <p>Elite training for a career in Michelin-starred kitchens and luxury bakeries.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right: Full-bleed Image -->
+            <div data-reveal style="position: relative; overflow: hidden; min-height: 600px;">
+                <img src="assets/images/img22.png" alt="Curriculum"
+                    style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover; display: block;">
+                <!-- Gradient overlay on left edge to blend with dark bg -->
+                <div style="position: absolute; top: 0; left: 0; width: 80px; height: 100%; background: linear-gradient(to right, var(--primary-black), transparent); z-index: 1;"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tool Showcase -->
+    <section class="tool-showcase">
+        <div class="container">
+            <div style="text-align: center; margin-bottom: 5rem;">
+                <span class="hero-tagline">What You Will Make</span>
+                <h2 class="section-title-split">Delicious Masterpieces</h2>
+            </div>
+
+            <div class="tool-grid">
+                <div data-reveal class="tool-item">
+                    <img src="assets/images/img23.png" alt="Pastry">
+                    <div class="tool-overlay">
+                        <h4 class="tool-name">Artisan Breads</h4>
+                    </div>
+                </div>
+                <div data-reveal class="tool-item">
+                    <img src="assets/images/img24.png" alt="Pastry">
+                    <div class="tool-overlay">
+                        <h4 class="tool-name">French Macarons</h4>
+                    </div>
+                </div>
+                <div data-reveal class="tool-item">
+                    <img src="assets/images/img25.png" alt="Pastry">
+                    <div class="tool-overlay">
+                        <h4 class="tool-name">Gourmet Tarts</h4>
+                    </div>
+                </div>
+                <div data-reveal class="tool-item">
+                    <img src="assets/images/tools.png" alt="Pastry">
+                    <div class="tool-overlay">
+                        <h4 class="tool-name">Viennoiserie</h4>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Student Gallery -->
+    <section class="gallery-preview" style="background: var(--bg-light);">
+        <div class="container">
+            <div class="gallery-header-home2">
+                <div>
+                    <span class="hero-tagline">Portfolio</span>
+                    <h2 class="section-title-split">Student Creations</h2>
+                    <p style="margin-top: 1rem; max-width: 600px; color: var(--text-muted); font-size: 1.1rem; line-height: 1.6;">
+                        Explore a curated collection of exquisite pastries, artisan breads, and masterful desserts 
+                        handcrafted by our talented students throughout their intensive training journey.
+                    </p>
+                </div>
+                <a href="gallery.html" class="btn btn-outline">View Full Gallery</a>
+            </div>
+
+            <div class="gallery-grid-home2">
+                <div class="gallery-item-home2" data-reveal>
+                    <img src="assets/images/img27.png" alt="Gallery">
+                </div>
+                <div class="gallery-item-home2" data-reveal>
+                    <img src="assets/images/img28.png" alt="Gallery">
+                </div>
+                <div class="gallery-item-home2" data-reveal>
+                    <img src="assets/images/img29.png" alt="Gallery">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Class Schedules -->
+    <section class="class-schedules" style="background: var(--bg-body); padding: 5rem 0;">
+        <div class="container">
+            <div style="text-align: center; margin-bottom: 3rem;">
+                <span class="hero-tagline">Plan Your Journey</span>
+                <h2 class="section-title-split">Upcoming Class Schedules</h2>
+            </div>
+            <div style="overflow-x: auto;">
+                <table style="width: 100%; border-collapse: collapse; min-width: 600px; box-shadow: var(--card-shadow); background: var(--bg-card); border-radius: 10px; overflow: hidden;">
+                    <thead style="background: var(--primary-black); color: white;">
+                        <tr>
+                            <th style="padding: 1.5rem; text-align: left;">Course Level</th>
+                            <th style="padding: 1.5rem; text-align: left;">Next Start Date</th>
+                            <th style="padding: 1.5rem; text-align: left;">Duration</th>
+                            <th style="padding: 1.5rem; text-align: left;">Availability</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr style="border-bottom: 1px solid var(--border-color);">
+                            <td style="padding: 1.5rem; font-weight: 600;">Beginner Artisan Breads</td>
+                            <td style="padding: 1.5rem;">Oct 12, 2026</td>
+                            <td style="padding: 1.5rem;">4 Weeks</td>
+                            <td style="padding: 1.5rem; color: #28a745; font-weight: bold;">Open</td>
+                        </tr>
+                        <tr style="border-bottom: 1px solid var(--border-color);">
+                            <td style="padding: 1.5rem; font-weight: 600;">Advanced French Pastries</td>
+                            <td style="padding: 1.5rem;">Nov 05, 2026</td>
+                            <td style="padding: 1.5rem;">8 Weeks</td>
+                            <td style="padding: 1.5rem; color: #ffc107; font-weight: bold;">Few Seats Left</td>
+                        </tr>
+                        <tr>
+                            <td style="padding: 1.5rem; font-weight: 600;">Professional Masterclass</td>
+                            <td style="padding: 1.5rem;">Jan 10, 2027</td>
+                            <td style="padding: 1.5rem;">6 Months</td>
+                            <td style="padding: 1.5rem; color: #dc3545; font-weight: bold;">Waitlist</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- Enrollment CTA -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-banner">
+                <div class="cta-content">
+                    <h2 class="section-title-split" style="color: white; margin-bottom: 1.5rem;">Ready to Start Baking?</h2>
+                    <p class="cta-text">Enroll in our upcoming classes or purchase a gift voucher for a loved one. Spaces fill up fast!</p>
+                    <div class="cta-form-wrapper" style="margin-top: 2rem; background: rgba(255,255,255,0.1); padding: 2rem; border-radius: 15px;">
+                        <form action="#" method="POST" style="display: flex; flex-direction: column; gap: 1rem; text-align: left;">
+                            <div>
+                                <label style="color: white; font-size: 0.9rem; margin-bottom: 0.5rem; display: block;">I am interested in:</label>
+                                <select style="width: 100%; box-sizing: border-box; padding: 1rem 2.5rem 1rem 1rem; border-radius: 8px; border: none; background: white; color: var(--primary-black); text-overflow: ellipsis;">
+                                    <option>Course Enrollment</option>
+                                    <option>Gift Voucher Enquiry</option>
+                                </select>
+                            </div>
+                            <style>
+                                .cta-form-row { display: flex; gap: 1rem; }
+                                .cta-form-row > input { flex: 1; padding: 1rem; border-radius: 8px; border: none; }
+                                @media (max-width: 600px) {
+                                    .cta-form-row { flex-direction: column; gap: 0.5rem; }
+                                }
+                            </style>
+                            <div class="cta-form-row">
+                                <input type="text" placeholder="Your Name" required>
+                                <input type="email" placeholder="Your Email" required>
+                            </div>
+                            <textarea placeholder="Message or specific course..." style="width: 100%; padding: 1rem; border-radius: 8px; border: none; min-height: 100px;"></textarea>
+                            <button type="submit" class="btn btn-primary" style="align-self: flex-start; margin-top: 1rem;">Send Enquiry</button>
+                        </form>
+                    </div>
+                </div>
+                <!-- Decorative element -->
+                <i class="fas fa-graduation-cap cta-bg-icon"></i>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <div class="logo footer-logo">
+                        <div class="logo-icon"><i class="fas fa-birthday-cake"></i></div>
+                        <span>Baking Studio</span>
+                    </div>
+                    <p class="footer-desc">Preserving the timeless art of artisan baking through world-class
+                        education and elite craftsmanship training.</p>
+                    <div class="footer-socials">
+                        <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+
+                <div>
+                    <h4 class="footer-title">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="courses.html">Courses</a></li>
+
+                        <li><a href="about.html">Our Story</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="footer-title">Courses</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Artisan Baking</a></li>
+                        <li><a href="#">Advanced Pastry</a></li>
+                        <li><a href="#">Professional Baking</a></li>
+                        <li><a href="#">Cake Decorating</a></li>
+                        <li><a href="#">Certifications</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="footer-title">Contact</h4>
+                    <ul class="footer-links">
+                        <li style="display: flex; gap: 10px; align-items: flex-start;"><i class="fas fa-map-marker-alt"
+                                style="color: var(--primary-gold); margin-top: 5px;"></i> 122 Rue du Rhone, Geneva,
+                            <br>Switzerland
+                        </li>
+                        <li style="display: flex; gap: 10px; align-items: center;"><i class="fas fa-phone"
+                                style="color: var(--primary-gold);"></i> +41 22 555 0123</li>
+                        <li style="display: flex; gap: 10px; align-items: center;"><i class="fas fa-envelope"
+                                style="color: var(--primary-gold);"></i> info@bakingstudio.com</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Baking Studio. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>

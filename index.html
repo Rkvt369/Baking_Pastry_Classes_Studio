@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Baking Studio | Baking & Pastry Classes Studio</title>
+    <meta name="description"
+        content="Master the art of baking at the world's most prestigious baking & pastry academy. Professional courses in artisan baking and pastry.">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+    <link rel="apple-touch-icon" href="assets/images/favicon.svg">
+
+
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/dark-mode.css">
+    <link rel="stylesheet" href="assets/css/rtl.css?v=2.2">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <div class="logo-icon"><i class="fas fa-birthday-cake"></i></div>
+                <span>Baking Studio</span>
+            </a>
+
+            <nav class="nav-menu">
+                <a href="index.html" class="nav-link active">Home 1</a>
+                <a href="home-2.html" class="nav-link">Home 2</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="courses.html" class="nav-link">Courses</a>
+                <a href="workshops.html" class="nav-link">Workshops</a>
+                <a href="gallery.html" class="nav-link">Gallery</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+                <div class="mobile-menu-actions">
+                    <div class="menu-toggle-row">
+                        <button class="rtl-toggle">RTL</button>
+                        <button class="theme-toggle"><i class="fas fa-moon"></i></button>
+                    </div>
+                    <a href="login.html" class="login-btn">Login</a>
+                </div>
+            </nav>
+
+            <div class="nav-actions">
+                <button class="rtl-toggle">RTL</button>
+                <button class="theme-toggle"><i class="fas fa-moon"></i></button>
+                <a href="login.html" class="login-btn">Login</a>
+                <button class="mobile-toggle"><i class="fas fa-bars"></i></button>
+            </div>
+        </div>
+    </header>
+
+    <style>
+        /* Unique Baking Animations */
+        @keyframes swayWheat {
+            0%, 100% { transform: rotate(-15deg); }
+            50% { transform: rotate(15deg); }
+        }
+        @keyframes spinPastry {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+        @keyframes stirSpoon {
+            0%, 100% { transform: rotate(0deg) translateX(0); }
+            25% { transform: rotate(20deg) translateX(10px); }
+            50% { transform: rotate(0deg) translateX(20px); }
+            75% { transform: rotate(-20deg) translateX(10px); }
+        }
+        @keyframes pulseMitt {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.2); }
+        }
+
+        .floating-icon-home {
+            position: absolute;
+            color: rgba(255, 255, 255, 0.4); /* Subtle opacity */
+            z-index: 1; 
+        }
+        /* Wheat swaying */
+        .h-icon-1 { top: 25%; left: 10%; font-size: 3rem; animation: swayWheat 4s infinite ease-in-out; }
+        /* Waffle/Pastry spinning */
+        .h-icon-2 { top: 60%; right: 12%; font-size: 3.5rem; animation: spinPastry 12s infinite linear; }
+        /* Oven mitt pulsing */
+        .h-icon-3 { bottom: 30%; left: 20%; font-size: 2.5rem; animation: pulseMitt 3s infinite ease-in-out; }
+        /* Spoon stirring */
+        .h-icon-4 { top: 15%; right: 25%; font-size: 2.5rem; animation: stirSpoon 4s infinite linear; }
+    </style>
+
+    <!-- Hero Section -->
+    <section class="hero" style="overflow: hidden;">
+        <!-- Thematic Baking Icons -->
+        <i class="fas fa-wheat-awn floating-icon-home h-icon-1"></i>
+        <i class="fas fa-stroopwafel floating-icon-home h-icon-2"></i>
+        <i class="fas fa-mitten floating-icon-home h-icon-3"></i>
+        <i class="fas fa-spoon floating-icon-home h-icon-4"></i>
+
+        <img src="assets/images/img1.png" alt="Baking Workshop" class="hero-bg">
+        <div class="container" style="position: relative; z-index: 2;">
+            <div class="hero-content fade-in">
+                <span class="hero-tagline">Excellence in Precision</span>
+                <h1 class="hero-title">Master the Art of <br><span style="color: var(--primary-gold);">Timeless
+                        Craftsmanship</span></h1>
+                <p class="hero-subtitle">The world's leading institution for professional baking & pastry. Join the elite ranks of master bakers.</p>
+                <div class="hero-btns">
+                    <a href="courses.html" class="btn btn-primary">Explore Courses</a>
+                    <a href="contact.html" class="btn btn-outline">Apply Now</a>
+                </div>
+
+                <div class="hero-counters">
+                    <div class="counter-item">
+                        <span class="counter-num" data-target="25">0</span>
+                        <span class="counter-label">Years of Heritage</span>
+                    </div>
+                    <div class="counter-item">
+                        <span class="counter-num" data-target="1500">0</span>
+                        <span class="counter-label">Master Graduates</span>
+                    </div>
+                    <div class="counter-item">
+                        <span class="counter-num" data-target="40">0</span>
+                        <span class="counter-label">Global Partners</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Academy -->
+    <section class="about-academy about-banner-home">
+        <div class="container">
+            <div class="split-grid">
+                <div data-reveal class="split-col-img">
+                    <img src="assets/images/img2.png" alt="Pastry Mastery"
+                        style="border-radius: 10px; box-shadow: 30px 30px 0 var(--primary-gold);">
+                </div>
+                <div data-reveal class="split-col-content">
+                    <span class="hero-tagline" style="color: var(--primary-gold);">Since 1998</span>
+                    <h2 class="section-title-split" style="margin-bottom: 1.5rem;">Legacy of Culinary Precision</h2>
+                    <p style="margin-bottom: 1.5rem; color: var(--text-muted);">Founded on the principles of artisan
+                        perfection, the Pastry Academy has been at the forefront of baking education for over two
+                        decades. Our mission is to preserve the ancient art of baking & pastry while embracing modern
+                        engineering innovations.</p>
+                    <p style="margin-bottom: 2rem; color: var(--text-muted);">We provide students with the environment,
+                        tools, and mentorship needed to master complex recipes and create the world's most exquisite
+                        desserts.</p>
+                    <div
+                        style="display: flex; gap: 2rem; border-left: 4px solid var(--primary-gold); padding-left: 2rem;">
+                        <div>
+                            <p style="font-style: italic; font-family: 'Playfair Display', serif; font-size: 1.5rem;">
+                                "Baking is not just a profession; it's a lifelong pursuit of perfection."</p>
+                            <p style="font-weight: 700; margin-top: 1rem;">- Chef Pierre, Founder</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Workshop Grid 1 -->
+    <section class="workshop-banner-home" style="background: var(--bg-section);">
+        <div class="container">
+            <div class="split-grid">
+                <div data-reveal class="split-col-content">
+                    <span class="hero-tagline">Academy Workshops</span>
+                    <h2 class="section-title-split">The Master's Workbench</h2>
+                    <p style="margin-bottom: 1.5rem;">Experience the precision of high-end baking & pastry in our
+                        state-of-the-art workshops. Our academy provides students with authentic professional baking tools and
+                        state-of-the-art kitchen equipment.</p>
+                    <p style="margin-bottom: 2.5rem;">From simple dough preparation to complex croissant lamination, we
+                        cover every aspect of the craft with hands-on mentorship.</p>
+                    <a href="workshops.html" class="btn btn-outline">Explore Workshops</a>
+                </div>
+                <div data-reveal class="split-col-img">
+                    <img src="assets/images/img5.png" alt="Workshop"
+                        style="border-radius: 20px; box-shadow: var(--card-shadow);">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Courses -->
+    <section class="courses-section">
+        <div class="container">
+            <div style="text-align: center; margin-bottom: 4rem;">
+                <span class="hero-tagline">Academic Programs</span>
+                <h2 style="font-size: 3rem;">Featured Certification Courses</h2>
+            </div>
+
+            <div class="course-grid">
+                <!-- Course 1 -->
+                <div class="course-card" data-reveal>
+                    <div style="height: 250px; overflow: hidden;">
+                        <img src="assets/images/img6.png"
+                            alt="Artisan Baking">
+                    </div>
+                    <div class="course-info">
+                        <h3 class="course-title">Artisan Baking</h3>
+                        <p class="course-desc">Master the fundamental principles of artisan desserts and assembly.
+                        </p>
+                        <div class="course-meta">
+                            <span class="course-duration">2 Years</span>
+                            <a href="#" class="learn-more">Learn More <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Course 2 -->
+                <div class="course-card" data-reveal>
+                    <div style="height: 250px; overflow: hidden;">
+                        <img src="assets/images/img7.png" alt="Advanced Pastry">
+                    </div>
+                    <div class="course-info">
+                        <h3 class="course-title">Advanced Pastry</h3>
+                        <p class="course-desc">Advanced techniques for creating and perfecting high-end
+                            pastries.</p>
+                        <div class="course-meta">
+                            <span class="course-duration">1 Year</span>
+                            <a href="#" class="learn-more">Learn More <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Course 3 -->
+                <div class="course-card" data-reveal>
+                    <div style="height: 250px; overflow: hidden;">
+                        <img src="assets/images/img4.png" alt="Professional Baking">
+                    </div>
+                    <div class="course-info">
+                        <h3 class="course-title">Professional Baking</h3>
+                        <p class="course-desc">Specialized training in the creation of luxury heritage
+                            pastries.</p>
+                        <div class="course-meta">
+                            <span class="course-duration">6 Months</span>
+                            <a href="#" class="learn-more">Learn More <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Fundamentals Showcase -->
+    <section class="fundamentals-section" style="padding: 100px 0; background: var(--bg-body);">
+        <div class="container">
+            <div style="text-align: center; margin-bottom: 4rem;">
+                <span class="hero-tagline">Core Techniques</span>
+                <h2 style="font-size: 3rem;">Mastering the Fundamentals</h2>
+                <p style="color: var(--text-muted); max-width: 700px; margin: 1rem auto;">Our rigorous curriculum breaks down the complexities of Swiss artisan baking into precise, repeatable techniques. Build your foundation.</p>
+            </div>
+
+            <div class="fundamentals-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2.5rem;">
+                <!-- Technique 1 -->
+                <div data-reveal class="fundamental-card" style="background: var(--bg-card); padding: 2.5rem; border-radius: 20px; border: 1px solid var(--border-color); text-align: center; transition: var(--transition-smooth); box-shadow: var(--card-shadow); cursor: pointer;" onmouseover="this.style.transform='translateY(-10px)'; this.style.borderColor='var(--primary-gold)';" onmouseout="this.style.transform='translateY(0)'; this.style.borderColor='var(--border-color)';">
+                    <div style="width: 70px; height: 70px; background: rgba(230, 126, 34, 0.1); color: var(--primary-gold); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 1.8rem; margin: 0 auto 1.5rem;">
+                        <i class="fas fa-layer-group"></i>
+                    </div>
+                    <h3 style="font-family: 'Playfair Display', serif; font-size: 1.5rem; margin-bottom: 1rem;">Precision Lamination</h3>
+                    <p style="color: var(--text-muted); font-size: 0.95rem;">Perfecting the delicate art of folding butter and dough to create hundreds of distinct layers for exquisite viennoiserie.</p>
+                </div>
+
+                <!-- Technique 2 -->
+                <div data-reveal class="fundamental-card" style="background: var(--bg-card); padding: 2.5rem; border-radius: 20px; border: 1px solid var(--border-color); text-align: center; transition: var(--transition-smooth); box-shadow: var(--card-shadow); cursor: pointer;" onmouseover="this.style.transform='translateY(-10px)'; this.style.borderColor='var(--primary-gold)';" onmouseout="this.style.transform='translateY(0)'; this.style.borderColor='var(--border-color)';">
+                    <div style="width: 70px; height: 70px; background: rgba(230, 126, 34, 0.1); color: var(--primary-gold); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 1.8rem; margin: 0 auto 1.5rem;">
+                        <i class="fas fa-temperature-high"></i>
+                    </div>
+                    <h3 style="font-family: 'Playfair Display', serif; font-size: 1.5rem; margin-bottom: 1rem;">Chocolate Tempering</h3>
+                    <p style="color: var(--text-muted); font-size: 0.95rem;">Controlling cocoa butter crystallization to achieve the perfect gloss, snap, and melt-in-mouth texture for luxury confections.</p>
+                </div>
+
+                <!-- Technique 3 -->
+                <div data-reveal class="fundamental-card" style="background: var(--bg-card); padding: 2.5rem; border-radius: 20px; border: 1px solid var(--border-color); text-align: center; transition: var(--transition-smooth); box-shadow: var(--card-shadow); cursor: pointer;" onmouseover="this.style.transform='translateY(-10px)'; this.style.borderColor='var(--primary-gold)';" onmouseout="this.style.transform='translateY(0)'; this.style.borderColor='var(--border-color)';">
+                    <div style="width: 70px; height: 70px; background: rgba(230, 126, 34, 0.1); color: var(--primary-gold); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 1.8rem; margin: 0 auto 1.5rem;">
+                        <i class="fas fa-bread-slice"></i>
+                    </div>
+                    <h3 style="font-family: 'Playfair Display', serif; font-size: 1.5rem; margin-bottom: 1rem;">Wild Fermentation</h3>
+                    <p style="color: var(--text-muted); font-size: 0.95rem;">Cultivating wild yeast starters to build complex flavor profiles, ideal crumb structure, and robust crusts in artisan sourdough.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Workshop Preview (Accredited Excellence) -->
+    <section class="workshop-preview" style="background: var(--bg-section);">
+        <div class="container">
+            <div class="split-grid">
+                <div data-reveal class="split-col-content">
+                    <span class="hero-tagline">Global Recognition</span>
+                    <h2 class="section-title-split">Accredited Excellence</h2>
+                    <p style="margin-bottom: 1.5rem;">Our curriculum is recognized by the world's leading luxury pastry
+                        brands and culinary federations. We don't just teach baking; we certify mastery.</p>
+                    <div class="stats-row-mobile">
+                        <div class="stat-item-mobile">
+                            <h3 class="stat-num-mobile">100%</h3>
+                            <p class="stat-label-mobile">Job Placement</p>
+                        </div>
+                        <div class="stat-item-mobile">
+                            <h3 class="stat-num-mobile">25+</h3>
+                            <p class="stat-label-mobile">Master Mentors</p>
+                        </div>
+                    </div>
+                    <a href="admissions.html" class="btn btn-primary" style="margin-top: 2rem;">Apply Now</a>
+                </div>
+                <div data-reveal class="split-col-img">
+                    <img src="assets/images/img3.png" alt="Recognition"
+                        style="border-radius: 20px; box-shadow: var(--card-shadow);">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials" style="background: var(--deep-navy); color: white;">
+        <div class="container">
+            <div style="text-align: center; margin-bottom: 4rem;">
+                <span class="hero-tagline" style="color: var(--primary-gold);">Success Stories</span>
+                <h2 style="font-size: 3rem; color: white;">What Our Alumni Say</h2>
+            </div>
+
+            <div class="testimonial-grid">
+                <div data-reveal class="testimonial-card">
+                    <i class="fas fa-quote-left testimonial-quote-icon"></i>
+                    <p class="testimonial-text">"The level
+                        of detail and precision taught at this academy is unparalleled. I graduated with the confidence
+                        to work on some of the world's most complex pastry creations."</p>
+                    <div class="testimonial-author">
+                        <img src="assets/images/img34.png" alt="Sarah Jenkins" class="testimonial-img">
+                        <div class="testimonial-author-info">
+                            <h4 class="testimonial-name">Sarah Jenkins</h4>
+                            <p class="testimonial-role">Senior Baker, Rolex</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div data-reveal class="testimonial-card">
+                    <i class="fas fa-quote-left testimonial-quote-icon"></i>
+                    <p class="testimonial-text">"A
+                        life-changing experience. The mentors are true masters of their craft. The academy didn't just
+                        teach me a skill; it gave me a career and a passion."</p>
+                    <div class="testimonial-author">
+                        <img src="assets/images/img35.png" alt="Maria Rodriguez" class="testimonial-img">
+                        <div class="testimonial-author-info">
+                            <h4 class="testimonial-name">Maria Rodriguez</h4>
+                            <p class="testimonial-role">Independent Pastry Chef</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-banner">
+                <div class="cta-content">
+                    <h2 class="cta-title">Begin Your Journey in Baking & Pastry</h2>
+                    <p class="cta-text">Enrollment for the Autumn 2026 intake is now open. Limited seats available for our master
+                        certification programs.</p>
+                    <div class="cta-btns">
+                        <a href="admissions.html" class="btn btn-black">Apply for Admissions</a>
+                        <a href="contact.html" class="btn btn-white">Request Prospectus</a>
+                    </div>
+                </div>
+                <!-- Decorative element -->
+                <i class="fas fa-birthday-cake cta-bg-icon"></i>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <div class="logo footer-logo">
+                        <div class="logo-icon"><i class="fas fa-birthday-cake"></i></div>
+                        <span>Baking Studio</span>
+                    </div>
+                    <p class="footer-desc">Preserving the timeless art of artisan baking through world-class
+                        education and elite craftsmanship training.</p>
+                    <div class="footer-socials">
+                        <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+
+                <div>
+                    <h4 class="footer-title">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">Our Story</a></li>
+                        <li><a href="courses.html">Courses</a></li>
+
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="footer-title">Courses</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Artisan Baking</a></li>
+                        <li><a href="#">Advanced Pastry</a></li>
+                        <li><a href="#">Professional Baking</a></li>
+                        <li><a href="#">Cake Decorating</a></li>
+                        <li><a href="#">Certifications</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="footer-title">Contact</h4>
+                    <ul class="footer-links">
+                        <li style="display: flex; gap: 10px; align-items: flex-start;"><i class="fas fa-map-marker-alt"
+                                style="color: var(--primary-gold); margin-top: 5px;"></i> 122 Rue du Rhone, Geneva,
+                            <br>Switzerland
+                        </li>
+                        <li style="display: flex; gap: 10px; align-items: center;"><i class="fas fa-phone"
+                                style="color: var(--primary-gold);"></i> +41 22 555 0123</li>
+                        <li style="display: flex; gap: 10px; align-items: center;"><i class="fas fa-envelope"
+                                style="color: var(--primary-gold);"></i> info@bakingstudio.com</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Baking Studio. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>
