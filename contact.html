@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en" dir="ltr">
 <head>
     <meta charset="UTF-8">
@@ -64,23 +64,25 @@
 
     <style>
         /* Mobile Alignment Fix for Contact Grid */
-        @media (max-width: 991px) {
+        @media (max-width: 1024px) {
             .contact-split-layout {
                 display: flex !important;
                 flex-direction: column !important;
                 gap: 3rem !important;
+                align-items: center !important;
             }
             .contact-cards-wrapper {
                 display: block !important;
                 width: 100% !important;
+                max-width: 800px !important;
+                margin: 0 auto !important;
             }
             .contact-grid-2x2 {
                 display: grid !important;
-                grid-template-columns: 1fr !important;
+                grid-template-columns: 1fr 1fr !important;
                 gap: 1.5rem !important;
                 width: 100% !important;
             }
-            /* Center all card content on mobile/tablet */
             .contact-cards-wrapper .inquiry-title {
                 text-align: center !important;
             }
@@ -95,10 +97,7 @@
             .contact-icon {
                 margin: 0 auto 1rem auto !important;
             }
-            .contact-card-title {
-                text-align: center !important;
-            }
-            .contact-card p {
+            .contact-card-title, .contact-card p {
                 text-align: center !important;
             }
             .contact-socials {
@@ -106,26 +105,32 @@
             }
             .inquiry-wrapper-new {
                 width: 100% !important;
+                max-width: 800px !important;
+                margin: 0 auto !important;
                 overflow: hidden !important;
             }
             .inquiry-card {
                 width: 100% !important;
                 box-sizing: border-box !important;
                 overflow: hidden !important;
-                padding: 2rem 1.2rem !important;
+                padding: 3rem 2rem !important;
             }
             .inquiry-title {
-                font-size: 1.6rem !important;
-                word-break: break-word !important;
-                white-space: normal !important;
+                font-size: 1.8rem !important;
+                text-align: center !important;
             }
-            .inquiry-card input,
-            .inquiry-card select,
-            .inquiry-card textarea,
-            .inquiry-card button {
+            .inquiry-card input, .inquiry-card select, .inquiry-card textarea, .inquiry-card button {
                 width: 100% !important;
                 box-sizing: border-box !important;
                 max-width: 100% !important;
+            }
+        }
+        @media (max-width: 600px) {
+            .contact-grid-2x2 {
+                grid-template-columns: 1fr !important;
+            }
+            .inquiry-card {
+                padding: 2rem 1.2rem !important;
             }
         }
     </style>
@@ -214,6 +219,64 @@
                     loading="lazy">
                 </iframe>
             </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section" style="padding-bottom: 100px; background: var(--bg-light);">
+        <div class="container">
+            <div data-reveal style="text-align: center; margin-bottom: 4rem;">
+                <span class="hero-tagline" style="color: var(--primary-gold);">Got Questions?</span>
+                <h2 class="section-title-split">Frequently Asked Questions</h2>
+            </div>
+            
+            <div class="faq-container" style="max-width: 800px; margin: 0 auto; display: flex; flex-direction: column; gap: 1rem;">
+                <details class="faq-item" style="background: var(--bg-card); border-radius: 12px; border: 1px solid var(--border-color); overflow: hidden; box-shadow: var(--card-shadow);">
+                    <summary style="padding: 1.5rem; font-size: 1.2rem; font-weight: 600; cursor: pointer; color: var(--text-heading); display: flex; justify-content: space-between; align-items: center; list-style: none;">
+                        Do I need prior baking experience?
+                        <i class="fas fa-chevron-down faq-icon" style="color: var(--primary-gold); transition: transform 0.3s;"></i>
+                    </summary>
+                    <div class="faq-content" style="padding: 0 1.5rem 1.5rem; color: var(--text-muted); line-height: 1.6;">
+                        No prior experience is required for our beginner courses! We start with the fundamentals and guide you step-by-step. For our masterclasses, we do recommend having basic knowledge or completing our foundational courses first.
+                    </div>
+                </details>
+
+                <details class="faq-item" style="background: var(--bg-card); border-radius: 12px; border: 1px solid var(--border-color); overflow: hidden; box-shadow: var(--card-shadow);">
+                    <summary style="padding: 1.5rem; font-size: 1.2rem; font-weight: 600; cursor: pointer; color: var(--text-heading); display: flex; justify-content: space-between; align-items: center; list-style: none;">
+                        Do you provide the baking ingredients and tools?
+                        <i class="fas fa-chevron-down faq-icon" style="color: var(--primary-gold); transition: transform 0.3s;"></i>
+                    </summary>
+                    <div class="faq-content" style="padding: 0 1.5rem 1.5rem; color: var(--text-muted); line-height: 1.6;">
+                        Yes, absolutely! We provide all premium ingredients, professional tools, and an apron for you to use during the class. You just need to bring yourself and a passion for baking.
+                    </div>
+                </details>
+
+                <details class="faq-item" style="background: var(--bg-card); border-radius: 12px; border: 1px solid var(--border-color); overflow: hidden; box-shadow: var(--card-shadow);">
+                    <summary style="padding: 1.5rem; font-size: 1.2rem; font-weight: 600; cursor: pointer; color: var(--text-heading); display: flex; justify-content: space-between; align-items: center; list-style: none;">
+                        What is your cancellation policy?
+                        <i class="fas fa-chevron-down faq-icon" style="color: var(--primary-gold); transition: transform 0.3s;"></i>
+                    </summary>
+                    <div class="faq-content" style="padding: 0 1.5rem 1.5rem; color: var(--text-muted); line-height: 1.6;">
+                        You can cancel or reschedule your class up to 48 hours in advance for a full refund. Cancellations made within 48 hours of the class start time are non-refundable, as we pre-purchase fresh ingredients.
+                    </div>
+                </details>
+
+                <details class="faq-item" style="background: var(--bg-card); border-radius: 12px; border: 1px solid var(--border-color); overflow: hidden; box-shadow: var(--card-shadow);">
+                    <summary style="padding: 1.5rem; font-size: 1.2rem; font-weight: 600; cursor: pointer; color: var(--text-heading); display: flex; justify-content: space-between; align-items: center; list-style: none;">
+                        Can I take home what I bake?
+                        <i class="fas fa-chevron-down faq-icon" style="color: var(--primary-gold); transition: transform 0.3s;"></i>
+                    </summary>
+                    <div class="faq-content" style="padding: 0 1.5rem 1.5rem; color: var(--text-muted); line-height: 1.6;">
+                        Of course! Everything you make during the class is yours to keep. We provide beautiful bakery boxes so you can safely transport your delicious creations home to share with friends and family.
+                    </div>
+                </details>
+            </div>
+            
+            <style>
+                .faq-item summary::-webkit-details-marker { display: none; }
+                .faq-item[open] summary .faq-icon { transform: rotate(180deg); }
+                .faq-item[open] summary { border-bottom: 1px solid var(--border-color); margin-bottom: 1rem; padding-bottom: 1rem; }
+            </style>
         </div>
     </section>
 

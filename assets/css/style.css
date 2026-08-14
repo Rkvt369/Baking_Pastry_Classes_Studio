@@ -48,7 +48,7 @@ body {
 
 h1, h2, h3, h4, h5, h6 {
     font-family: 'Playfair Display', serif;
-    font-weight: 700;
+    font-weight: 500;
     color: var(--text-heading);
     transition: color 0.4s ease;
 }
@@ -198,7 +198,7 @@ section {
     gap: 10px;
     font-family: 'Playfair Display', serif;
     font-size: 1.3rem;
-    font-weight: 700;
+    font-weight: 500;
     color: var(--primary-gold);
     text-decoration: none;
     text-transform: uppercase;
@@ -281,7 +281,7 @@ body.dark-mode .nav-link {
     justify-content: center;
     transition: var(--transition-smooth);
     color: var(--text-heading);
-    font-weight: 600;
+    font-weight: 500;
     font-size: 0.8rem;
 }
 
@@ -313,7 +313,7 @@ body.dark-mode .rtl-toggle {
     background: var(--text-heading);
     color: var(--bg-body);
     border-radius: 50px;
-    font-weight: 600;
+    font-weight: 500;
     font-size: 0.9rem;
     position: relative;
     overflow: hidden;
@@ -385,7 +385,7 @@ body.dark-mode .rtl-toggle {
     display: inline-block;
     text-transform: uppercase;
     letter-spacing: 2px;
-    font-weight: 600;
+    font-weight: 500;
     box-shadow: 0 4px 15px rgba(230, 126, 34, 0.3);
 }
 
@@ -413,7 +413,7 @@ body.dark-mode .rtl-toggle {
 .btn {
     padding: 1.2rem 2.5rem;
     border-radius: 50px;
-    font-weight: 600;
+    font-weight: 500;
     text-transform: uppercase;
     letter-spacing: 1px;
     transition: var(--transition-smooth);
@@ -496,7 +496,7 @@ input[type="radio"] {
 
 label {
     color: var(--text-heading);
-    font-weight: 600;
+    font-weight: 500;
 }
 
 /* --- Course Card Alt --- */
@@ -561,7 +561,7 @@ label {
 .counter-num {
     display: block;
     font-size: 2.5rem;
-    font-weight: 700;
+    font-weight: 500;
     color: var(--primary-gold);
     font-family: 'Playfair Display', serif;
 }
@@ -631,14 +631,14 @@ label {
 }
 
 .course-duration {
-    font-weight: 700;
+    font-weight: 500;
     color: var(--primary-gold);
     font-size: 0.9rem;
 }
 
 .learn-more {
     color: var(--primary-black);
-    font-weight: 600;
+    font-weight: 500;
     text-decoration: none;
     font-size: 0.9rem;
     display: flex;
@@ -989,11 +989,14 @@ body.dark-mode .cta-banner .btn-white:hover {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 4rem;
-    align-items: start;
+    align-items: stretch;
 }
 
 .instructor-card {
     text-align: center;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
 }
 
 .instructor-img {
@@ -1020,6 +1023,10 @@ body.dark-mode .cta-banner .btn-white:hover {
     font-size: 1.5rem;
     margin-bottom: 0.5rem;
     font-family: 'Playfair Display', serif;
+    flex-grow: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
 
 .instructors-preview .instructor-name {
@@ -1028,7 +1035,7 @@ body.dark-mode .cta-banner .btn-white:hover {
 
 .instructor-role {
     color: var(--primary-gold);
-    font-weight: 600;
+    font-weight: 500;
     text-transform: uppercase;
     font-size: 0.9rem;
     letter-spacing: 1px;
@@ -1070,7 +1077,7 @@ body.dark-mode .cta-banner .btn-white:hover {
 
 .instructor-role-home2 {
     color: var(--primary-gold);
-    font-weight: 600;
+    font-weight: 500;
     text-transform: uppercase;
     font-size: 0.8rem;
     letter-spacing: 1px;
@@ -1250,7 +1257,7 @@ body.dark-mode .cta-banner .btn-white:hover {
     padding: 0.6rem 1.2rem;
     border-radius: 50px;
     font-size: 0.85rem;
-    font-weight: 700;
+    font-weight: 500;
     text-transform: uppercase;
     letter-spacing: 1px;
     display: inline-flex;
@@ -1333,7 +1340,7 @@ body.dark-mode .cta-banner .btn-white:hover {
 
 .mandate-num {
     font-size: 1.5rem;
-    font-weight: 700;
+    font-weight: 500;
     color: rgba(0, 0, 0, 0.35);
     font-family: 'Playfair Display', serif;
     transition: var(--transition-smooth);
@@ -1446,7 +1453,7 @@ body.dark-mode .cta-banner .btn-white:hover {
 .video-item .video-title {
     font-size: 1.4rem !important;
     font-family: 'Playfair Display', serif;
-    font-weight: 700 !important;
+    font-weight: 500 !important;
     line-height: 1.2;
 }
 
@@ -1527,7 +1534,7 @@ body.dark-mode .back-to-top {
 
 .tuition-table th {
     padding: 1.5rem 0;
-    font-weight: 700;
+    font-weight: 500;
     color: var(--primary-gold);
     border-bottom: 1px solid var(--border-color);
     text-align: left;
@@ -1606,7 +1613,7 @@ body.dark-mode .back-to-top {
     align-items: center;
     justify-content: center;
     color: white;
-    font-weight: 700;
+    font-weight: 500;
     font-size: 1.2rem;
     flex-shrink: 0;
     box-shadow: 0 5px 15px rgba(212, 175, 55, 0.2);
@@ -1802,7 +1809,7 @@ body.dark-mode .back-to-top {
 .form-group label {
     display: block;
     margin-bottom: 0.8rem;
-    font-weight: 600;
+    font-weight: 500;
     color: var(--text-heading);
 }
 
@@ -1996,7 +2003,7 @@ body.dark-mode .mobile-toggle {
         padding: 0.8rem;
         border-radius: 12px;
         color: var(--text-heading);
-        font-weight: 600;
+        font-weight: 500;
         display: flex;
         align-items: center;
         justify-content: center;
@@ -2012,7 +2019,7 @@ body.dark-mode .mobile-toggle {
         border-radius: 12px;
         background: var(--text-heading);
         color: var(--bg-body);
-        font-weight: 700;
+        font-weight: 500;
         text-decoration: none;
         font-size: 1rem;
     }
@@ -2883,4 +2890,12 @@ img {
     .workshop-banner-home .split-col-content {
         order: 0;
     }
+}
+
+/* Added plus symbol to hero counters */
+.hero-counters .counter-num::after { content: '+'; }
+
+@media (max-width: 768px) {
+    .footer-grid > div:last-child .footer-links { display: inline-flex; flex-direction: column; align-items: flex-start; text-align: left; }
+    .footer-grid > div:last-child .footer-links li { justify-content: flex-start !important; }
 }
