@@ -198,7 +198,7 @@ section {
     gap: 10px;
     font-family: 'Playfair Display', serif;
     font-size: 1.3rem;
-    font-weight: 500;
+    font-weight: 700;
     color: var(--primary-gold);
     text-decoration: none;
     text-transform: uppercase;
@@ -207,16 +207,15 @@ section {
 }
 
 .logo-icon {
-    width: 36px;
-    height: 36px;
-    background: var(--primary-gold);
-    border-radius: 10px; /* Modern squircle */
+    width: auto;
+    height: auto;
+    background: transparent;
     display: flex;
     align-items: center;
     justify-content: center;
-    color: white;
-    font-size: 1.1rem;
-    box-shadow: 0 4px 15px rgba(212, 175, 55, 0.3);
+    color: var(--primary-gold);
+    font-size: 1.8rem;
+    box-shadow: none;
 }
 
 .nav-menu {
@@ -310,30 +309,19 @@ body.dark-mode .rtl-toggle {
 
 .login-btn {
     padding: 0.8rem 2rem;
-    background: var(--text-heading);
-    color: var(--bg-body);
+    background: var(--primary-gold);
+    color: white;
+    border: 2px solid var(--primary-gold);
     border-radius: 50px;
     font-weight: 500;
     font-size: 0.9rem;
-    position: relative;
-    overflow: hidden;
-    z-index: 1;
-}
-
-.login-btn::before {
-    content: '';
-    position: absolute;
-    top: 0;
-    left: -100%;
-    width: 100%;
-    height: 100%;
-    background: var(--primary-gold);
     transition: var(--transition-smooth);
-    z-index: -1;
 }
 
-.login-btn:hover::before {
-    left: 0;
+.login-btn:hover {
+    background: var(--primary-black);
+    border-color: var(--primary-black);
+    color: white;
 }
 
 /* --- Hero Section --- */
@@ -419,27 +407,55 @@ body.dark-mode .rtl-toggle {
     transition: var(--transition-smooth);
     display: inline-block;
     cursor: pointer;
+    position: relative;
+    overflow: hidden;
+    z-index: 1;
 }
 
 .btn-primary {
     background: var(--primary-gold);
     color: white;
     border: 2px solid var(--primary-gold);
+    position: relative;
+    overflow: hidden;
+    z-index: 1;
 }
 
 .btn-primary:hover {
-    background: var(--primary-black) !important;
+    background: transparent !important;
     color: white !important;
     border-color: var(--primary-black) !important;
     transform: translateY(-5px);
     box-shadow: 0 10px 20px rgba(0,0,0,0.15);
 }
 
+.btn-primary::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: var(--primary-black);
+    transition: var(--transition-smooth);
+    z-index: -1;
+}
+
+.btn-primary:hover::before {
+    left: 0;
+}
+
 /* Hover override for primary buttons in dark sections to ensure high visibility */
+.video-showcase .btn-primary::before,
+.hero .btn-primary::before,
+.hero-2 .btn-primary::before {
+    background: #FFFFFF;
+}
+
 .video-showcase .btn-primary:hover,
 .hero .btn-primary:hover,
 .hero-2 .btn-primary:hover {
-    background: #FFFFFF !important;
+    background: transparent !important;
     color: var(--primary-black) !important;
     border-color: #FFFFFF !important;
     box-shadow: 0 10px 20px rgba(255, 255, 255, 0.15);
@@ -746,6 +762,13 @@ label {
     gap: 1.5rem;
     justify-content: center;
     flex-wrap: wrap;
+}
+
+.cta-btns .btn {
+    flex: 1;
+    min-width: 250px;
+    max-width: 300px;
+    text-align: center;
 }
 
 .btn-black {
@@ -2729,7 +2752,7 @@ body.dark-mode .mobile-toggle {
 @media (max-width: 1024px) {
     .header { padding: 0.8rem 0; }
     .logo { font-size: 1.2rem; }
-    .logo-icon { width: 35px; height: 35px; font-size: 1rem; }
+    .logo-icon { width: auto; height: auto; font-size: 1.4rem; }
 }
 
 /* Horizontal Scroll Prevention */

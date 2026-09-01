@@ -157,8 +157,12 @@ body.dark-mode .btn-white:hover {
     color: #FFFFFF !important;
 }
 
+body.dark-mode .btn-primary::before {
+    background: #FFFFFF;
+}
+
 body.dark-mode .btn-primary:hover {
-    background: #FFFFFF !important;
+    background: transparent !important;
     border-color: #FFFFFF !important;
     color: #0A0A0A !important;
     box-shadow: 0 10px 20px rgba(255, 255, 255, 0.1);
@@ -227,5 +231,5 @@ body.dark-mode .mandate-primary-card:hover .mandate-icon {
 
 /* Miscellaneous */
 body.dark-mode .logo-icon {
-    box-shadow: 0 4px 15px rgba(212, 175, 55, 0.4);
+    box-shadow: none;
 }
